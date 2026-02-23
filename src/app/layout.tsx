@@ -71,7 +71,7 @@ export default function RootLayout({
           geistMono.variable
         )}
       >
-        <div className="relative flex h-[60vh] w-full flex-col overflow-y-auto">
+        <div className="relative flex h-[100vh] w-full flex-col overflow-y-auto">
           <StickyBanner className="bg-gradient-to-b from-blue-500 to-blue-600">
             <p className="mx-0 max-w-[90%] text-neutral-300 text-sm tracking-wide">
               🚀 Building Intelligent AI Agents & Automation Systems for modern businesses.{" "}
