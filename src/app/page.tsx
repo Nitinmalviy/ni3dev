@@ -30,6 +30,26 @@ export default function Page() {
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
               />
+              <BlurFade delay={BLUR_FADE_DELAY * 2}>
+                <a
+                  href="https://ni3labs.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 mt-2 px-4 py-1.5 rounded-full border border-border bg-muted/60 hover:bg-muted transition-colors group w-fit"
+                >
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                  </span>
+                  <span className="text-sm text-muted-foreground">
+                    Founder at{" "}
+                    <span className="text-foreground font-semibold group-hover:underline underline-offset-2">
+                      ni3labs
+                    </span>
+                  </span>
+                  <ArrowUpRight className="h-3.5 w-3.5 text-muted-foreground group-hover:text-foreground transition-colors" />
+                </a>
+              </BlurFade>
             </div>
             <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
               <Avatar className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
@@ -139,6 +159,6 @@ export default function Page() {
           <ContactSection />
         </BlurFade>
       </section>
-    </main>
+    </main >
   );
 }
