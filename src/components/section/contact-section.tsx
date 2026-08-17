@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Icons } from "@/components/icons";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 import { DATA } from "@/data/resume";
 
@@ -20,22 +21,45 @@ export default function ContactSection() {
         />
       </div>
       <div className="relative flex flex-col items-center gap-4 text-center">
-        <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-          Get in Touch
+        <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-balance">
+          Available for freelance backend projects
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Want to chat? Just shoot me a dm{" "}
+          Have an API, an accounting system, or a deployment that needs
+          building? Tell me what you&apos;re working on and I&apos;ll tell you
+          if I can help.
+        </p>
+
+        <Link
+          href={DATA.contact.bookingUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-2 inline-flex items-center justify-center rounded-xl bg-primary px-6 py-3 text-sm font-medium text-background transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+        >
+          Book a 15-min call
+        </Link>
+
+        <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-sm text-muted-foreground">
           <Link
-            href={DATA.contact.social.X.url}
+            href={`mailto:${DATA.contact.email}`}
+            className="inline-flex items-center gap-1.5 hover:text-foreground hover:underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
+          >
+            <Icons.email className="size-4 flex-none" aria-hidden />
+            {DATA.contact.email}
+          </Link>
+          <span className="hidden sm:inline text-border" aria-hidden>
+            |
+          </span>
+          <Link
+            href={DATA.contact.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
+            className="inline-flex items-center gap-1.5 hover:text-foreground hover:underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
           >
-            with a direct question on twitter
-          </Link>{" "}
-          and I&apos;ll respond whenever I can. I will ignore all
-          soliciting.
-        </p>
+            <Icons.whatsapp className="size-4 flex-none" aria-hidden />
+            WhatsApp
+          </Link>
+        </div>
       </div>
     </div>
   );

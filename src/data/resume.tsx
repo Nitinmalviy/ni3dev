@@ -10,7 +10,7 @@ import { Java } from "@/components/ui/svgs/java";
 export const DATA = {
   name: "Nitin Malviya",
   initials: "NM",
-  url: "https://ni3dev.com",
+  url: "https://ni3dev.vercel.app",
   location: "Indore, Madhya Pradesh, India",
   locationLink: "https://www.google.com/maps/place/Indore",
 
@@ -47,10 +47,15 @@ export const DATA = {
   contact: {
     email: "nitinmalviya172@gmail.com",
     tel: "+916261014296",
+    whatsapp:
+      "https://wa.me/916261014296?text=Hi%20Nitin%2C%20I'd%20like%20to%20discuss%20a%20backend%20project.",
+    // Swap this for a Cal.com / Calendly URL when you have one.
+    bookingUrl:
+      "https://wa.me/916261014296?text=Hi%20Nitin%2C%20I'd%20like%20to%20book%20a%2015-min%20call.",
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://github.com/yourusername",
+        url: "https://github.com/Nitinmalviy",
         icon: Icons.github,
         navbar: true,
       },
@@ -129,21 +134,98 @@ export const DATA = {
     {
       school: "DAVV, Indore",
       href: "#",
-      degree: "Bachelor of Computer Applications (BCA) - 78%",
+      degree: "Bachelor of Computer Applications (BCA)",
       logoUrl: "/davv.png",
       start: "2020",
       end: "2023",
     },
   ],
 
-  projects: [
+  services: [
+    {
+      title: "Backend API Development",
+      description:
+        "Production REST APIs with authentication, RBAC, and caching built in from day one. Clean architecture that your next developer can actually read.",
+      timeline: "2–4 weeks",
+      technologies: ["Node.js", "NestJS", "PostgreSQL", "MongoDB"],
+    },
+    {
+      title: "Accounting & Invoicing Systems",
+      description:
+        "Multi-currency ledgers, tax handling, and invoice generation that reconcile correctly. Exports to PDF and Excel your finance team will trust.",
+      timeline: "4–8 weeks",
+      technologies: ["Multi-currency", "Reporting", "PDF/Excel", "Audit trails"],
+    },
+    {
+      title: "AWS Deployment & CI/CD",
+      description:
+        "Get off your laptop and onto real infrastructure with zero-downtime deploys. Dockerised, reverse-proxied, and shipping on every push to main.",
+      timeline: "1–2 weeks",
+      technologies: ["EC2", "Docker", "Nginx", "GitHub Actions"],
+    },
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Discovery call",
+      description:
+        "A 15-minute call to understand the problem, your constraints, and whether I'm the right fit. No pitch deck.",
+    },
+    {
+      step: "02",
+      title: "Fixed scope + quote",
+      description:
+        "You get a written scope, a fixed price, and a delivery date before any code is written. No hourly surprises.",
+    },
+    {
+      step: "03",
+      title: "Weekly delivery",
+      description:
+        "Working software in a staging environment every week. You review real progress, not status reports.",
+    },
+  ],
+
+  clientWork: [
+    {
+      title: "Vardhman Lifestyle",
+      href: "https://www.vardhmanlifestyle.in/",
+      dates: "2025",
+      active: true,
+      description:
+        "Built a full e-commerce platform for a home textiles brand that took them from zero online presence to accepting live orders, with Razorpay checkout, Cloudinary-backed product media, and a self-serve catalogue the owner manages without a developer.",
+      technologies: [
+        "Next.js 15",
+        "Tailwind v4",
+        "MongoDB",
+        "NextAuth v5",
+        "Cloudinary",
+        "Razorpay",
+      ],
+      image: "/vardhman.png",
+      video: "",
+    },
+    {
+      title: "4BrainsTech",
+      href: "https://www.4brainstech.com/",
+      dates: "2025",
+      active: true,
+      description:
+        "Built and shipped the company's public-facing web presence end to end — design through AWS deployment — giving them a fast, self-manageable site that replaced a stalled internal project.",
+      technologies: ["Next.js", "Node.js", "PostgreSQL", "AWS EC2"],
+      image: "/4brainstech.png",
+      video: "",
+    },
+  ],
+
+  professionalExperience: [
     {
       title: "Numetric",
       href: "https://numetric.co/",
       dates: "2025 - Present",
       active: true,
       description:
-        "Enterprise-grade accounting and financial management software. Responsible for backend APIs, financial data handling, RBAC authorization, and performance optimization.",
+        "Built a multi-currency exchange engine and a 21-report Excel generation system for a multi-region accounting platform serving businesses across MENA.",
       technologies: ["React", "Node.js", "NestJS", "PostgreSQL", "Redis", "AWS EC2"],
       image: "/numetric.png",
       video: "",
@@ -154,20 +236,9 @@ export const DATA = {
       dates: "2025",
       active: true,
       description:
-        "Contributed to full stack development for Hanat platform with secure APIs and optimized server-side business logic.",
+        "Built the secure API layer and server-side business logic that let the platform handle authenticated user workflows reliably in production.",
       technologies: ["React", "Node.js", "Express.js", "MongoDB"],
       image: "/hanat.png",
-      video: "",
-    },
-    {
-      title: "4BrainsTech",
-      href: "https://www.4brainstech.com/",
-      dates: "2025",
-      active: true,
-      description:
-        "Corporate business website with modern UI and backend integration, deployed on AWS infrastructure.",
-      technologies: ["Next.js", "Node.js", "PostgreSQL", "AWS EC2"],
-      image: "/4brainstech.png",
       video: "",
     },
     {
@@ -176,7 +247,7 @@ export const DATA = {
       dates: "2024",
       active: true,
       description:
-        "Blockchain-powered flight tracking platform with real-time updates using WebSockets and AWS deployment.",
+        "Built the real-time WebSocket layer that pushed live flight status to users within seconds of an airline update, backed by blockchain-verified records.",
       technologies: ["React", "Node.js", "WebSockets", "MongoDB"],
       image: "/gotravelx.png",
       video: "",
@@ -187,7 +258,7 @@ export const DATA = {
       dates: "2024",
       active: true,
       description:
-        "Secure cryptocurrency trading platform with Web3 integration and smart contract interactions.",
+        "Built the Web3 integration layer connecting the trading interface to on-chain smart contracts, so users could transact directly from their own wallets.",
       technologies: ["React", "Node.js", "MongoDB", "Web3.js"],
       image: "/pbmc.png",
       video: "",
