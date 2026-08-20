@@ -188,6 +188,26 @@ export const DATA = {
 
   clientWork: [
     {
+      title: "VidhyaCare",
+      href: "https://www.vidhyacare.in/",
+      dates: "2025",
+      active: true,
+      description:
+        "Built a subscription telemedicine platform end to end — patients join a live video OPD queue, keep prescriptions and lab reports in an encrypted family locker, and get e-prescriptions generated as PDFs. Ships six modules across separate patient, doctor, and admin portals on ₹149–₹349/month Razorpay plans.",
+      technologies: [
+        "Next.js",
+        "Express",
+        "TypeScript",
+        "MongoDB",
+        "LiveKit",
+        "Razorpay",
+        "AWS S3",
+        "PDFKit",
+      ],
+      image: "/vidhyacare.png",
+      video: "",
+    },
+    {
       title: "Vardhman Lifestyle",
       href: "https://www.vardhmanlifestyle.in/",
       dates: "2025",
@@ -214,29 +234,6 @@ export const DATA = {
         "Built and shipped the company's public-facing web presence end to end — design through AWS deployment — giving them a fast, self-manageable site that replaced a stalled internal project.",
       technologies: ["Next.js", "Node.js", "PostgreSQL", "AWS EC2"],
       image: "/4brainstech.png",
-      video: "",
-    },
-  ],
-
-  personalWork: [
-    {
-      title: "VidhyaCare",
-      href: "https://www.vidhyacare.in/",
-      dates: "2025",
-      active: true,
-      description:
-        "Built a subscription telemedicine platform end to end — patients join a live video OPD queue, keep prescriptions and lab reports in an encrypted family locker, and get e-prescriptions generated as PDFs. Ships six modules across separate patient, doctor, and admin portals on ₹149–₹349/month Razorpay plans.",
-      technologies: [
-        "Next.js",
-        "Express",
-        "TypeScript",
-        "MongoDB",
-        "LiveKit",
-        "Razorpay",
-        "AWS S3",
-        "PDFKit",
-      ],
-      image: "/vidhyacare.png",
       video: "",
     },
   ],
