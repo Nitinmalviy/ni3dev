@@ -218,6 +218,29 @@ export const DATA = {
     },
   ],
 
+  personalWork: [
+    {
+      title: "VidhyaCare",
+      href: "https://www.vidhyacare.in/",
+      dates: "2025",
+      active: true,
+      description:
+        "Built a subscription telemedicine platform end to end — patients join a live video OPD queue, keep prescriptions and lab reports in an encrypted family locker, and get e-prescriptions generated as PDFs. Ships six modules across separate patient, doctor, and admin portals on ₹149–₹349/month Razorpay plans.",
+      technologies: [
+        "Next.js",
+        "Express",
+        "TypeScript",
+        "MongoDB",
+        "LiveKit",
+        "Razorpay",
+        "AWS S3",
+        "PDFKit",
+      ],
+      image: "/vidhyacare.png",
+      video: "",
+    },
+  ],
+
   professionalExperience: [
     {
       title: "Numetric",

@@ -61,6 +61,34 @@ export default function ProjectsSection() {
 
                 <div className="flex flex-col gap-y-4">
                     <div className="flex flex-col gap-y-1 max-w-[800px] mx-auto w-full">
+                        <h3 className="text-lg font-bold">Personal Projects</h3>
+                        <p className="text-sm text-muted-foreground text-pretty">
+                            Products I build and run myself.
+                        </p>
+                    </div>
+                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 max-w-[800px] mx-auto auto-rows-fr">
+                        {DATA.personalWork.map((project, id) => (
+                            <BlurFade
+                                key={project.title}
+                                delay={BLUR_FADE_DELAY * 13 + id * 0.05}
+                                className="h-full"
+                            >
+                                <ProjectCard
+                                    href={project.href}
+                                    title={project.title}
+                                    description={project.description}
+                                    dates={project.dates}
+                                    tags={project.technologies}
+                                    image={project.image}
+                                    video={project.video}
+                                />
+                            </BlurFade>
+                        ))}
+                    </div>
+                </div>
+
+                <div className="flex flex-col gap-y-4">
+                    <div className="flex flex-col gap-y-1 max-w-[800px] mx-auto w-full">
                         <h3 className="text-lg font-bold">Professional Experience</h3>
                         <p className="text-sm text-muted-foreground text-pretty">
                             Employer products I contributed to as part of an engineering
